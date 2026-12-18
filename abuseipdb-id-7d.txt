@@ -1,8 +1,8 @@
 #
 # Aggregated Blocklist for AbuseIPDB: Indonesia most reported IP addresses.
 #
-# Number of ips:          1292
-# Last updated:           2026-12-18 04:37:28
+# Number of ips:          1309
+# Last updated:           2026-12-18 12:14:12
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -351,6 +351,7 @@
 103.182.192.194  # ID  AS17995   PT iForte Global Internet
 103.182.192.6    # ID  AS17995   PT iForte Global Internet
 103.182.195.75   # ID  AS17995   PT iForte Global Internet
+103.182.202.42   # ID  AS17995   PT iForte Global Internet
 103.182.223.198  # ID  AS17995   PT iForte Global Internet
 103.182.231.122  # ID  AS17995   PT iForte Global Internet
 103.182.235.156  # ID  AS17995   PT iForte Global Internet
@@ -390,6 +391,7 @@
 103.207.98.2     # ID  AS134643  PT Jaya Kartha Solusindo
 103.208.103.35   # ID  AS134648  PT Tidar Lintas Nusa
 103.210.116.222  # ID  AS64024   PT Yesi Media Utama
+103.211.107.85   # ID  AS150998  PT Atmega Telecomindo Nusantara
 103.213.234.148  # ID  AS136873  MEGADATA-ISP
 103.214.112.160  # ID  AS136052  PT Cloud Hosting Indonesia
 103.215.187.86   # ID  AS141664  PT Jaringan Inti Exadata
@@ -425,6 +427,7 @@
 103.235.74.98    # ID  AS141120  PT Warna Data Multimedia
 103.236.188.103  # ID  AS63878   PT Victory Network Indonesia
 103.24.212.42    # ID  AS132649  PT Adau Putra Network
+103.240.109.106  # ID  AS58819   PT Arsenet Global Solusi
 103.240.110.227  # ID  AS58819   PT Arsenet Global Solusi
 103.241.205.82   # ID  AS132678  Universitas Jember
 103.241.205.83   # ID  AS132678  Universitas Jember
@@ -461,6 +464,7 @@
 103.39.70.253    # ID  AS150274  PT Gateway media Zafira
 103.4.134.26     # ID  AS149931  PT Salib Kasih Internet
 103.41.206.149   # ID  AS58397   PT Infinys System Indonesia
+103.41.206.80    # ID  AS58397   PT Infinys System Indonesia
 103.42.241.11    # ID  AS151578  Dinas Komunikasi Informatika Statistik dan Persandian Kabupaten Kepulauan Meranti
 103.46.186.148   # ID  AS150462  PT Air Lintas Komunikasi
 103.46.8.98      # ID  AS64300   PT JARINGANKU SARANA NUSANTARA
@@ -575,6 +579,7 @@
 104.28.218.135   # ID  AS13335   Cloudflare, Inc.
 104.28.218.136   # ID  AS13335   Cloudflare, Inc.
 104.28.219.241   # ID  AS13335   Cloudflare, Inc.
+104.28.219.243   # ID  AS13335   Cloudflare, Inc.
 104.28.219.244   # ID  AS13335   Cloudflare, Inc.
 104.28.219.245   # ID  AS13335   Cloudflare, Inc.
 104.28.226.245   # ID  AS13335   Cloudflare, Inc.
@@ -588,6 +593,7 @@
 104.28.250.135   # ID  AS13335   Cloudflare, Inc.
 104.28.250.136   # ID  AS13335   Cloudflare, Inc.
 104.28.251.241   # ID  AS13335   Cloudflare, Inc.
+104.28.251.242   # ID  AS13335   Cloudflare, Inc.
 104.28.251.243   # ID  AS13335   Cloudflare, Inc.
 104.28.251.244   # ID  AS13335   Cloudflare, Inc.
 104.28.251.245   # ID  AS13335   Cloudflare, Inc.
@@ -596,11 +602,13 @@
 104.64.10.214    # ID  AS63949   Akamai Connected Cloud
 109.111.52.38    # ID  AS141968  PT Industri Kreatif Digital
 109.176.17.174   # ID  AS141968  PT Industri Kreatif Digital
+110.136.184.226  # ID  AS7713    PT Telekomunikasi Indonesia
 110.136.190.194  # ID  AS7713    PT Telekomunikasi Indonesia
 110.136.236.94   # ID  AS7713    PT Telekomunikasi Indonesia
 110.136.237.136  # ID  AS7713    PT Telekomunikasi Indonesia
 110.138.118.99   # ID  AS7713    PT Telekomunikasi Indonesia
 110.138.135.162  # ID  AS7713    PT Telekomunikasi Indonesia
+110.139.126.133  # ID  AS7713    PT Telekomunikasi Indonesia
 110.239.91.219   # ID  AS136907  HUAWEI CLOUDS
 111.95.173.47    # ID  AS23700   Linknet-Fastnet ASN
 112.78.138.82    # ID  AS17451   BIZNET NETWORKS
@@ -614,6 +622,7 @@
 114.12.33.37     # ID  -         -
 114.12.4.101     # ID  -         -
 114.12.4.223     # ID  -         -
+114.12.4.226     # ID  -         -
 114.12.6.193     # ID  -         -
 114.12.6.225     # ID  -         -
 114.12.9.228     # ID  -         -
@@ -630,6 +639,7 @@
 116.254.101.102  # ID  AS55693   PT. Bangun Abadi Teknologi Indonesia
 116.254.112.229  # ID  AS55666   PT Media Sarana Data
 116.254.124.70   # ID  AS38496   PT Cyber Network Indonesia
+116.254.97.155   # ID  AS45700   PT. NAP Info Lintas Nusa
 116.254.97.254   # ID  AS45700   PT. NAP Info Lintas Nusa
 116.254.98.19    # ID  AS45700   PT. NAP Info Lintas Nusa
 116.68.161.206   # ID  AS56246   PT Sumber Data Indonesia
@@ -651,6 +661,7 @@
 118.99.98.245    # ID  AS17451   BIZNET NETWORKS
 119.252.162.202  # ID  AS9341    PT INDONESIA COMNETS PLUS
 119.47.88.254    # ID  AS38527   JAWA POS NATIONAL NETWORK MEDIALINK, PT
+121.101.129.153  # ID  AS131706  PT SELARAS CITRA TERABIT
 121.101.185.26   # ID  AS38785   PT. BORNEO BROADBAND TECHNOLOGY
 122.248.43.237   # ID  AS45325   PT PC24 Telekomunikasi Indonesia
 123.231.165.2    # ID  AS4800    PT Aplikanusa Lintasarta
@@ -695,6 +706,7 @@
 139.0.23.124     # ID  AS9905    Linknet ASN
 139.0.28.226     # ID  AS9905    Linknet ASN
 139.255.108.114  # ID  AS9905    Linknet ASN
+139.255.116.226  # ID  AS9905    Linknet ASN
 139.255.254.163  # ID  AS9905    Linknet ASN
 139.255.62.10    # ID  AS9905    Linknet ASN
 140.213.187.75   # ID  AS139994  PT XL Axiata Tbk
@@ -781,6 +793,7 @@
 160.19.18.238    # ID  AS149360  PT Indo Telemedia Solusi
 160.22.134.79    # ID  AS152810  PT GALAXY SINERGI NETWORK
 160.25.237.249   # ID  AS153105  PT Nada Freedom Indonesia
+163.223.55.34    # ID  AS153718  PT Jelajah Media Komunikasi
 163.227.253.170  # ID  AS153904  PT Equator Telecom Indonesia
 163.227.86.116   # ID  AS151043  PT Lintas Data Internasional
 163.53.186.26    # ID  AS9341    PT INDONESIA COMNETS PLUS
@@ -836,6 +849,8 @@
 180.178.94.158   # ID  AS45722   Widya Intersat Nusantara, PT
 180.178.94.159   # ID  AS45722   Widya Intersat Nusantara, PT
 180.241.91.185   # ID  AS7713    PT Telekomunikasi Indonesia
+180.242.107.74   # ID  AS7713    PT Telekomunikasi Indonesia
+180.242.194.47   # ID  AS7713    PT Telekomunikasi Indonesia
 180.242.196.2    # ID  AS7713    PT Telekomunikasi Indonesia
 180.242.91.170   # ID  AS7713    PT Telekomunikasi Indonesia
 180.243.35.14    # ID  AS7713    PT Telekomunikasi Indonesia
@@ -848,6 +863,7 @@
 180.250.196.141  # ID  AS7713    PT Telekomunikasi Indonesia
 180.250.33.132   # ID  AS7713    PT Telekomunikasi Indonesia
 180.250.37.154   # ID  AS7713    PT Telekomunikasi Indonesia
+180.250.38.10    # ID  AS7713    PT Telekomunikasi Indonesia
 180.251.153.76   # ID  AS7713    PT Telekomunikasi Indonesia
 180.252.62.210   # ID  AS7713    PT Telekomunikasi Indonesia
 182.10.131.109   # ID  AS23693   PT. Telekomunikasi Selular
@@ -932,6 +948,7 @@
 182.253.240.91   # ID  AS17451   BIZNET NETWORKS
 182.253.31.67    # ID  AS17451   BIZNET NETWORKS
 182.253.44.40    # ID  AS17451   BIZNET NETWORKS
+182.253.67.63    # ID  AS17451   BIZNET NETWORKS
 182.253.79.178   # ID  AS17451   BIZNET NETWORKS
 182.253.79.194   # ID  AS17451   BIZNET NETWORKS
 182.50.249.59    # ID  AS45786   PT. Hawk Teknologi Solusi
