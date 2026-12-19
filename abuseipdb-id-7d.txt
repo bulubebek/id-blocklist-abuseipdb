@@ -1,8 +1,8 @@
 #
 # Aggregated Blocklist for AbuseIPDB: Indonesia most reported IP addresses.
 #
-# Number of ips:          1326
-# Last updated:           2026-12-19 16:44:03
+# Number of ips:          1331
+# Last updated:           2026-12-19 20:59:46
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -604,6 +604,7 @@
 109.176.17.174   # ID  AS141968  PT Industri Kreatif Digital
 110.136.184.226  # ID  AS7713    PT Telekomunikasi Indonesia
 110.136.190.194  # ID  AS7713    PT Telekomunikasi Indonesia
+110.136.191.110  # ID  AS7713    PT Telekomunikasi Indonesia
 110.136.236.94   # ID  AS7713    PT Telekomunikasi Indonesia
 110.136.237.136  # ID  AS7713    PT Telekomunikasi Indonesia
 110.138.135.162  # ID  AS7713    PT Telekomunikasi Indonesia
@@ -650,8 +651,10 @@
 117.20.56.26     # ID  AS23951   PT JEMBATAN CITRA NUSANTARA
 117.74.122.13    # ID  AS38515   GRAHAMEDIA INFORMASI, PT.
 118.151.223.48   # ID  AS9326    PT Centrin Utama
+118.96.41.141    # ID  AS7713    PT Telekomunikasi Indonesia
 118.97.175.120   # ID  AS7713    PT Telekomunikasi Indonesia
 118.97.196.34    # ID  AS7713    PT Telekomunikasi Indonesia
+118.97.45.233    # ID  AS7713    PT Telekomunikasi Indonesia
 118.97.46.244    # ID  AS7713    PT Telekomunikasi Indonesia
 118.99.102.146   # ID  AS17451   BIZNET NETWORKS
 118.99.106.117   # ID  AS17451   BIZNET NETWORKS
@@ -731,6 +734,7 @@
 157.15.63.84     # ID  AS152373  PT Anugerah Media Data Nusantara
 157.20.144.241   # ID  AS150279  PT Lintas Network Solusi
 157.20.189.103   # ID  AS152422  Dinas Komunikasi dan Informatika Kabupaten Lamongan
+157.20.207.141   # ID  AS152436  PT Erajaya Telco Indonesia
 157.20.32.166    # ID  AS152390  PT Intercloud Digital Inovasi
 157.20.32.171    # ID  AS152390  PT Intercloud Digital Inovasi
 157.20.32.173    # ID  AS152390  PT Intercloud Digital Inovasi
@@ -760,6 +764,7 @@
 157.66.56.107    # ID  AS58477   Argon Data Communication
 157.66.56.221    # ID  AS58477   Argon Data Communication
 157.85.204.14    # ID  AS24203   PT XL Axiata
+157.85.204.40    # ID  AS24203   PT XL Axiata
 157.85.208.225   # ID  AS24203   PT XL Axiata
 157.85.221.147   # ID  AS24203   PT XL Axiata
 158.140.163.1    # ID  AS63859   PT. Eka Mas Republik

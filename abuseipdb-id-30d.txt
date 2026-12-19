@@ -1,8 +1,8 @@
 #
 # Aggregated Blocklist for AbuseIPDB: Indonesia most reported IP addresses.
 #
-# Number of ips:          2069
-# Last updated:           2026-12-19 16:44:02
+# Number of ips:          2073
+# Last updated:           2026-12-19 20:59:45
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -873,6 +873,7 @@
 110.136.184.226  # ID  AS7713    PT Telekomunikasi Indonesia
 110.136.190.194  # ID  AS7713    PT Telekomunikasi Indonesia
 110.136.190.52   # ID  AS7713    PT Telekomunikasi Indonesia
+110.136.191.110  # ID  AS7713    PT Telekomunikasi Indonesia
 110.136.191.217  # ID  AS7713    PT Telekomunikasi Indonesia
 110.136.236.94   # ID  AS7713    PT Telekomunikasi Indonesia
 110.136.237.136  # ID  AS7713    PT Telekomunikasi Indonesia
@@ -962,8 +963,10 @@
 118.136.119.168  # ID  AS23700   Linknet-Fastnet ASN
 118.137.150.171  # ID  AS23700   Linknet-Fastnet ASN
 118.151.223.48   # ID  AS9326    PT Centrin Utama
+118.96.41.141    # ID  AS7713    PT Telekomunikasi Indonesia
 118.97.175.120   # ID  AS7713    PT Telekomunikasi Indonesia
 118.97.196.34    # ID  AS7713    PT Telekomunikasi Indonesia
+118.97.45.233    # ID  AS7713    PT Telekomunikasi Indonesia
 118.97.46.244    # ID  AS7713    PT Telekomunikasi Indonesia
 118.99.102.146   # ID  AS17451   BIZNET NETWORKS
 118.99.102.162   # ID  AS17451   BIZNET NETWORKS
@@ -1145,6 +1148,7 @@
 157.66.56.107    # ID  AS58477   Argon Data Communication
 157.66.56.221    # ID  AS58477   Argon Data Communication
 157.85.204.14    # ID  AS24203   PT XL Axiata
+157.85.204.40    # ID  AS24203   PT XL Axiata
 157.85.207.187   # ID  AS24203   PT XL Axiata
 157.85.208.225   # ID  AS24203   PT XL Axiata
 157.85.209.46    # ID  AS139994  PT XL Axiata Tbk
