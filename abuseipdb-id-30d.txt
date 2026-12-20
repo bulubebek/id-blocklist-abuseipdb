@@ -1,8 +1,8 @@
 #
 # Aggregated Blocklist for AbuseIPDB: Indonesia most reported IP addresses.
 #
-# Number of ips:          2064
-# Last updated:           2026-12-20 11:48:41
+# Number of ips:          2070
+# Last updated:           2026-12-20 17:00:35
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -51,6 +51,7 @@
 103.118.82.254   # ID  AS135482  Indonesia Network Information Center
 103.119.139.35   # ID  AS137381  Dinas Komunikasi dan Informatika Kabupaten Grobogan
 103.120.170.70   # ID  AS63859   PT. Eka Mas Republik
+103.120.170.88   # ID  AS63859   PT. Eka Mas Republik
 103.121.17.220   # ID  AS63859   PT. Eka Mas Republik
 103.121.17.79    # ID  AS63859   PT. Eka Mas Republik
 103.121.180.132  # ID  AS135478  PT. Cyberindo Aditama
@@ -1209,6 +1210,7 @@
 163.7.11.126     # ID  AS150436  Byteplus Pte. Ltd.
 163.7.11.155     # ID  AS150436  Byteplus Pte. Ltd.
 163.7.13.17      # ID  AS150436  Byteplus Pte. Ltd.
+163.7.13.196     # ID  AS150436  Byteplus Pte. Ltd.
 163.7.3.154      # ID  AS150436  Byteplus Pte. Ltd.
 163.7.3.241      # ID  AS150436  Byteplus Pte. Ltd.
 163.7.3.26       # ID  AS150436  Byteplus Pte. Ltd.
@@ -1320,7 +1322,9 @@
 180.252.235.152  # ID  AS7713    PT Telekomunikasi Indonesia
 180.252.49.76    # ID  AS7713    PT Telekomunikasi Indonesia
 180.252.62.210   # ID  AS7713    PT Telekomunikasi Indonesia
+180.94.8.66      # ID  AS152040  PT Barokah Abadi Sukses Teknologi
 180.94.8.69      # ID  AS152040  PT Barokah Abadi Sukses Teknologi
+182.10.100.101   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.100.177   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.129.119   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.131.108   # ID  AS23693   PT. Telekomunikasi Selular
@@ -1510,6 +1514,7 @@
 182.8.161.80     # ID  AS23693   PT. Telekomunikasi Selular
 182.8.178.52     # ID  AS23693   PT. Telekomunikasi Selular
 182.8.178.79     # ID  AS23693   PT. Telekomunikasi Selular
+182.8.179.109    # ID  AS23693   PT. Telekomunikasi Selular
 182.8.179.122    # ID  AS23693   PT. Telekomunikasi Selular
 182.8.179.126    # ID  AS23693   PT. Telekomunikasi Selular
 182.8.179.136    # ID  AS23693   PT. Telekomunikasi Selular
@@ -1620,6 +1625,7 @@
 202.65.238.88    # ID  AS45700   PT. NAP Info Lintas Nusa
 202.65.239.206   # ID  AS45700   PT. NAP Info Lintas Nusa
 202.65.239.223   # ID  AS45700   PT. NAP Info Lintas Nusa
+202.65.239.29    # ID  AS45700   PT. NAP Info Lintas Nusa
 202.65.239.47    # ID  AS45700   PT. NAP Info Lintas Nusa
 202.73.26.31     # ID  AS141892  CV Andhika Pratama Sanggoro
 202.75.100.113   # ID  AS45710   Yudhawira Khatulistiwa, PT
