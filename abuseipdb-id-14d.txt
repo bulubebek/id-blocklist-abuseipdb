@@ -1,8 +1,8 @@
 #
 # Aggregated Blocklist for AbuseIPDB: Indonesia most reported IP addresses.
 #
-# Number of ips:          1843
-# Last updated:           2026-12-27 12:51:50
+# Number of ips:          1855
+# Last updated:           2026-12-27 21:58:11
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -309,18 +309,27 @@
 103.157.48.123   # ID  AS63859   PT. Eka Mas Republik
 103.158.121.12   # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.123  # ID  AS141127  PT Anugerah Cimanuk Raya
+103.158.121.133  # ID  AS141127  PT Anugerah Cimanuk Raya
+103.158.121.141  # ID  AS141127  PT Anugerah Cimanuk Raya
+103.158.121.143  # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.156  # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.164  # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.18   # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.181  # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.187  # ID  AS141127  PT Anugerah Cimanuk Raya
+103.158.121.191  # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.201  # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.21   # ID  AS141127  PT Anugerah Cimanuk Raya
+103.158.121.215  # ID  AS141127  PT Anugerah Cimanuk Raya
+103.158.121.225  # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.27   # ID  AS141127  PT Anugerah Cimanuk Raya
+103.158.121.36   # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.4    # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.41   # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.55   # ID  AS141127  PT Anugerah Cimanuk Raya
+103.158.121.59   # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.73   # ID  AS141127  PT Anugerah Cimanuk Raya
+103.158.121.75   # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.97   # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.13.219   # ID  AS138089  PT.Global Media Data Prima
 103.158.162.242  # ID  AS17995   PT iForte Global Internet
@@ -348,6 +357,7 @@
 103.164.214.250  # ID  AS17995   PT iForte Global Internet
 103.164.252.47   # ID  AS141918  PT DesktopIP Teknologi Indonesia
 103.164.80.66    # ID  AS134650  Politeknik Negeri Batam
+103.164.80.90    # ID  AS134650  Politeknik Negeri Batam
 103.165.126.130  # ID  AS17995   PT iForte Global Internet
 103.165.127.196  # ID  AS17995   PT iForte Global Internet
 103.165.128.173  # ID  AS17995   PT iForte Global Internet
@@ -927,6 +937,7 @@
 157.15.63.84     # ID  AS152373  PT Anugerah Media Data Nusantara
 157.15.80.28     # ID  AS152384  PT Digitama Network Indonesia
 157.20.144.241   # ID  AS150279  PT Lintas Network Solusi
+157.20.159.56    # ID  AS141120  PT Warna Data Multimedia
 157.20.189.103   # ID  AS152422  Dinas Komunikasi dan Informatika Kabupaten Lamongan
 157.20.207.141   # ID  AS152436  PT Erajaya Telco Indonesia
 157.20.32.166    # ID  AS152390  PT Intercloud Digital Inovasi
@@ -962,6 +973,7 @@
 157.66.56.221    # ID  AS58477   Argon Data Communication
 157.85.204.14    # ID  AS24203   PT XL Axiata
 157.85.204.40    # ID  AS24203   PT XL Axiata
+157.85.206.48    # ID  AS139994  PT XL Axiata Tbk
 157.85.207.155   # ID  AS24203   PT XL Axiata
 157.85.207.187   # ID  AS24203   PT XL Axiata
 157.85.208.225   # ID  AS24203   PT XL Axiata
