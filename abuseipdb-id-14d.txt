@@ -1,8 +1,8 @@
 #
 # Aggregated Blocklist for AbuseIPDB: Indonesia most reported IP addresses.
 #
-# Number of ips:          1817
-# Last updated:           2026-12-28 05:26:33
+# Number of ips:          1830
+# Last updated:           2026-12-28 15:54:23
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -606,6 +606,7 @@
 103.52.115.189   # ID  AS136052  PT Cloud Hosting Indonesia
 103.52.16.98     # ID  AS133811  PT Inti Bangun Sejahtera, tbk
 103.55.36.199    # ID  AS136052  PT Cloud Hosting Indonesia
+103.55.38.139    # ID  AS136052  PT Cloud Hosting Indonesia
 103.56.207.208   # ID  AS58477   Argon Data Communication
 103.59.160.118   # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.160.119   # ID  AS150493  PT Gunung Sedayu Sentosa
@@ -759,6 +760,7 @@
 110.138.135.162  # ID  AS7713    PT Telekomunikasi Indonesia
 110.139.126.133  # ID  AS7713    PT Telekomunikasi Indonesia
 110.139.88.68    # ID  AS7713    PT Telekomunikasi Indonesia
+110.139.92.131   # ID  AS7713    PT Telekomunikasi Indonesia
 110.239.91.219   # ID  AS136907  HUAWEI CLOUDS
 111.95.154.170   # ID  AS23700   Linknet-Fastnet ASN
 111.95.173.47    # ID  AS23700   Linknet-Fastnet ASN
@@ -892,6 +894,7 @@
 139.255.116.226  # ID  AS9905    Linknet ASN
 139.255.254.163  # ID  AS9905    Linknet ASN
 139.255.62.10    # ID  AS9905    Linknet ASN
+139.255.65.34    # ID  AS9905    Linknet ASN
 140.213.187.75   # ID  AS139994  PT XL Axiata Tbk
 140.213.187.79   # ID  AS139994  PT XL Axiata Tbk
 144.79.195.98    # ID  -         -
@@ -961,6 +964,7 @@
 157.66.56.221    # ID  AS58477   Argon Data Communication
 157.85.204.14    # ID  AS24203   PT XL Axiata
 157.85.204.40    # ID  AS24203   PT XL Axiata
+157.85.206.220   # ID  AS139994  PT XL Axiata Tbk
 157.85.206.48    # ID  AS139994  PT XL Axiata Tbk
 157.85.207.155   # ID  AS24203   PT XL Axiata
 157.85.207.187   # ID  AS24203   PT XL Axiata
@@ -1035,6 +1039,7 @@
 165.154.150.65   # ID  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 165.154.151.176  # ID  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 165.154.151.207  # ID  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+165.154.208.147  # ID  AS142002  Scloud Pte Ltd
 165.154.208.159  # ID  AS142002  Scloud Pte Ltd
 165.154.48.160   # ID  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 165.154.48.24    # ID  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
@@ -1211,6 +1216,7 @@
 182.253.79.194   # ID  AS17451   BIZNET NETWORKS
 182.253.79.195   # ID  AS17451   BIZNET NETWORKS
 182.50.249.59    # ID  AS45786   PT. Hawk Teknologi Solusi
+182.8.131.128    # ID  AS23693   PT. Telekomunikasi Selular
 182.8.161.100    # ID  AS23693   PT. Telekomunikasi Selular
 182.8.161.102    # ID  AS23693   PT. Telekomunikasi Selular
 182.8.161.103    # ID  AS23693   PT. Telekomunikasi Selular
@@ -1296,6 +1302,7 @@
 182.8.226.179    # ID  AS23693   PT. Telekomunikasi Selular
 182.8.226.205    # ID  AS23693   PT. Telekomunikasi Selular
 182.8.226.250    # ID  AS23693   PT. Telekomunikasi Selular
+182.8.249.120    # ID  AS23693   PT. Telekomunikasi Selular
 182.8.249.169    # ID  AS23693   PT. Telekomunikasi Selular
 182.8.249.170    # ID  AS23693   PT. Telekomunikasi Selular
 182.8.34.11      # ID  AS23693   PT. Telekomunikasi Selular
@@ -1356,6 +1363,7 @@
 202.51.102.86    # ID  AS17995   PT iForte Global Internet
 202.51.124.26    # ID  AS17995   PT iForte Global Internet
 202.51.197.166   # ID  AS55685   PT Jala Lintas Media
+202.51.199.250   # ID  AS55685   PT Jala Lintas Media
 202.51.199.5     # ID  AS55685   PT Jala Lintas Media
 202.51.203.132   # ID  AS55685   PT Jala Lintas Media
 202.51.211.13    # ID  AS55685   PT Jala Lintas Media
@@ -1446,6 +1454,7 @@
 34.101.113.217   # ID  AS396982  Google LLC
 34.101.114.27    # ID  AS396982  Google LLC
 34.101.126.118   # ID  AS396982  Google LLC
+34.101.128.161   # ID  AS396982  Google LLC
 34.101.129.145   # ID  AS396982  Google LLC
 34.101.137.19    # ID  AS396982  Google LLC
 34.101.137.215   # ID  AS396982  Google LLC
@@ -1457,6 +1466,7 @@
 34.101.174.152   # ID  AS396982  Google LLC
 34.101.179.242   # ID  AS396982  Google LLC
 34.101.192.193   # ID  AS396982  Google LLC
+34.101.195.215   # ID  AS396982  Google LLC
 34.101.195.50    # ID  AS396982  Google LLC
 34.101.196.66    # ID  AS396982  Google LLC
 34.101.201.223   # ID  AS396982  Google LLC
@@ -1476,6 +1486,7 @@
 34.101.254.14    # ID  AS396982  Google LLC
 34.101.32.43     # ID  AS396982  Google LLC
 34.101.34.26     # ID  AS396982  Google LLC
+34.101.37.66     # ID  AS396982  Google LLC
 34.101.37.91     # ID  AS396982  Google LLC
 34.101.39.139    # ID  AS396982  Google LLC
 34.101.53.95     # ID  AS396982  Google LLC
@@ -1641,6 +1652,7 @@
 36.64.36.101     # ID  AS7713    PT Telekomunikasi Indonesia
 36.64.36.185     # ID  AS7713    PT Telekomunikasi Indonesia
 36.64.36.207     # ID  AS7713    PT Telekomunikasi Indonesia
+36.64.50.194     # ID  AS7713    PT Telekomunikasi Indonesia
 36.64.68.99      # ID  AS7713    PT Telekomunikasi Indonesia
 36.66.128.218    # ID  AS7713    PT Telekomunikasi Indonesia
 36.66.149.250    # ID  AS7713    PT Telekomunikasi Indonesia
@@ -1775,6 +1787,7 @@
 43.247.39.242    # ID  AS38320   PT Maxindo Mitra Solusi
 43.252.106.174   # ID  AS45305   Lintas Data Prima, PT
 45.126.43.38     # ID  AS151592  PT Awan Data Teknologi
+45.198.148.2     # ID  AS63859   PT. Eka Mas Republik
 45.198.32.107    # ID  AS138089  PT.Global Media Data Prima
 45.198.33.21     # ID  AS138089  PT.Global Media Data Prima
 45.198.33.95     # ID  AS138089  PT.Global Media Data Prima
