@@ -1,8 +1,8 @@
 #
 # Aggregated Blocklist for AbuseIPDB: Indonesia most reported IP addresses.
 #
-# Number of ips:          2379
-# Last updated:           2026-12-29 14:44:31
+# Number of ips:          2389
+# Last updated:           2026-12-29 23:15:19
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -356,6 +356,7 @@
 103.154.179.18   # ID  AS131705  PT Aneka Teguh Jaya
 103.154.230.57   # ID  AS136121  PT Digital Media Telematika
 103.154.77.48    # ID  AS140481  PT Tonggak Teknologi Netikom
+103.155.106.162  # ID  AS138842  PT Internetwork Komunikasi Indonesia
 103.155.197.44   # ID  AS141071  PT Jembatan Data Pangrango
 103.155.199.88   # ID  AS58821   PT Lintas Jaringan Nusantara
 103.155.224.143  # ID  AS141075  PT Satu Visi Kreasi Indonesia
@@ -429,6 +430,7 @@
 103.163.111.246  # ID  AS141930  PT Galunggung Access Solutions
 103.163.139.117  # ID  AS55688   PT. Beon Intermedia
 103.164.174.93   # ID  AS58821   PT Lintas Jaringan Nusantara
+103.164.20.50    # ID  AS141899  PT Malfi Karya Berkah
 103.164.214.250  # ID  AS17995   PT iForte Global Internet
 103.164.252.47   # ID  AS141918  PT DesktopIP Teknologi Indonesia
 103.164.57.37    # ID  AS141903  PT Natha Buana Indonesia
@@ -509,6 +511,7 @@
 103.173.139.218  # ID  AS147078  PT Serayu Multi Connection
 103.173.140.185  # ID  AS58485   WIFIAN ID
 103.174.113.11   # ID  AS139952  PT Trisari Data Indonusa
+103.174.122.206  # ID  AS147096  PT Jaya Sejahtra Nugraha
 103.174.122.30   # ID  AS147096  PT Jaya Sejahtra Nugraha
 103.174.19.83    # ID  AS131111  PT Mora Telematika Indonesia
 103.174.19.84    # ID  AS131111  PT Mora Telematika Indonesia
@@ -567,6 +570,7 @@
 103.183.14.82    # ID  AS17995   PT iForte Global Internet
 103.183.18.52    # ID  AS17995   PT iForte Global Internet
 103.183.74.214   # ID  AS136052  PT Cloud Hosting Indonesia
+103.183.75.19    # ID  AS136052  PT Cloud Hosting Indonesia
 103.184.122.76   # ID  AS149705  PT Wijaya Trimitra Indonesia
 103.184.122.92   # ID  AS149705  PT Wijaya Trimitra Indonesia
 103.184.128.252  # ID  AS149680  CV Restu Media
@@ -603,6 +607,7 @@
 103.191.15.188   # ID  AS38513   PT Aplikanusa Lintasarta
 103.191.17.155   # ID  AS38513   PT Aplikanusa Lintasarta
 103.191.196.242  # ID  AS149934  PT Pangkalan Lintas Data
+103.191.218.119  # ID  AS149930  PT Replay Inti Media
 103.191.63.51    # ID  AS138115  PT Deneva
 103.193.145.123  # ID  AS58821   PT Lintas Jaringan Nusantara
 103.193.178.8    # ID  AS136052  PT Cloud Hosting Indonesia
@@ -1264,6 +1269,7 @@
 160.19.146.89    # ID  AS152775  PT Taska Sarana Nusantara
 160.19.146.95    # ID  AS152775  PT Taska Sarana Nusantara
 160.19.165.210   # ID  AS152779  PT Delta Solusi Internet
+160.19.166.118   # ID  AS138115  PT Deneva
 160.19.179.5     # ID  AS152787  PT Jaringan Cyber Evo
 160.19.18.238    # ID  AS149360  PT Indo Telemedia Solusi
 160.19.19.148    # ID  AS149360  PT Indo Telemedia Solusi
@@ -1502,6 +1508,7 @@
 182.10.169.49    # ID  AS23693   PT. Telekomunikasi Selular
 182.10.169.52    # ID  AS23693   PT. Telekomunikasi Selular
 182.10.169.54    # ID  AS23693   PT. Telekomunikasi Selular
+182.10.72.245    # ID  AS23693   PT. Telekomunikasi Selular
 182.10.97.182    # ID  AS23693   PT. Telekomunikasi Selular
 182.10.99.141    # ID  AS23693   PT. Telekomunikasi Selular
 182.11.129.114   # ID  AS23693   PT. Telekomunikasi Selular
@@ -1871,6 +1878,7 @@
 34.101.113.217   # ID  AS396982  Google LLC
 34.101.114.27    # ID  AS396982  Google LLC
 34.101.115.23    # ID  AS396982  Google LLC
+34.101.119.158   # ID  AS396982  Google LLC
 34.101.126.118   # ID  AS396982  Google LLC
 34.101.128.161   # ID  AS396982  Google LLC
 34.101.129.145   # ID  AS396982  Google LLC
@@ -2275,6 +2283,7 @@
 43.173.11.170    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.173.11.187    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.173.11.69     # ID  AS132203  Tencent Building, Kejizhongyi Avenue
+43.173.11.89     # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.173.15.233    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.173.19.166    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.173.19.182    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
@@ -2292,6 +2301,7 @@
 43.173.39.56     # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.173.41.130    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.173.48.142    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
+43.173.52.166    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.173.52.76     # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.173.53.213    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.173.53.218    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
