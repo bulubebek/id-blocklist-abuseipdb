@@ -1,8 +1,8 @@
 #
 # Aggregated Blocklist for AbuseIPDB: Indonesia most reported IP addresses.
 #
-# Number of ips:          2387
-# Last updated:           2026-12-31 05:37:42
+# Number of ips:          2392
+# Last updated:           2026-12-31 14:04:15
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -86,6 +86,7 @@
 103.126.9.102    # ID  AS138106  PT Lintas Telematika Nusantara
 103.127.98.114   # ID  AS133800  PT Biznet Gio Nusantara
 103.130.117.112  # ID  AS45305   Lintas Data Prima, PT
+103.130.117.18   # ID  AS45305   Lintas Data Prima, PT
 103.130.117.74   # ID  AS45305   Lintas Data Prima, PT
 103.130.130.56   # ID  AS63859   PT. Eka Mas Republik
 103.130.18.0     # ID  AS63859   PT. Eka Mas Republik
@@ -1217,6 +1218,7 @@
 157.66.56.221    # ID  AS58477   Argon Data Communication
 157.85.204.14    # ID  AS24203   PT XL Axiata
 157.85.204.40    # ID  AS24203   PT XL Axiata
+157.85.206.217   # ID  AS139994  PT XL Axiata Tbk
 157.85.206.220   # ID  AS139994  PT XL Axiata Tbk
 157.85.206.48    # ID  AS139994  PT XL Axiata Tbk
 157.85.207.155   # ID  AS24203   PT XL Axiata
@@ -1678,6 +1680,7 @@
 182.8.249.37     # ID  AS23693   PT. Telekomunikasi Selular
 182.8.34.11      # ID  AS23693   PT. Telekomunikasi Selular
 182.8.38.240     # ID  AS23693   PT. Telekomunikasi Selular
+182.8.38.63      # ID  AS23693   PT. Telekomunikasi Selular
 182.8.65.114     # ID  AS23693   PT. Telekomunikasi Selular
 182.8.98.29      # ID  AS23693   PT. Telekomunikasi Selular
 182.8.98.70      # ID  AS23693   PT. Telekomunikasi Selular
@@ -1706,6 +1709,7 @@
 202.148.15.54    # ID  AS38778   PT. Dutakom Wibawa Putra
 202.150.131.18   # ID  AS23949   PT Comtronics Systems
 202.150.138.153  # ID  AS23949   PT Comtronics Systems
+202.150.138.154  # ID  AS23949   PT Comtronics Systems
 202.150.151.81   # ID  AS23949   PT Comtronics Systems
 202.150.68.21    # ID  AS131111  PT Mora Telematika Indonesia
 202.150.68.7     # ID  AS131111  PT Mora Telematika Indonesia
@@ -1790,6 +1794,7 @@
 202.65.239.29    # ID  AS45700   PT. NAP Info Lintas Nusa
 202.65.239.31    # ID  AS45700   PT. NAP Info Lintas Nusa
 202.65.239.47    # ID  AS45700   PT. NAP Info Lintas Nusa
+202.67.12.226    # ID  AS24195   PT. Dhecyber Flow Indonesia
 202.73.26.31     # ID  AS141892  CV Andhika Pratama Sanggoro
 202.73.27.172    # ID  AS55701   PT. Usaha Adisanggoro
 202.74.74.91     # ID  AS133800  PT Biznet Gio Nusantara
