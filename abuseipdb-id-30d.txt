@@ -1,8 +1,8 @@
 #
 # Aggregated Blocklist for AbuseIPDB: Indonesia most reported IP addresses.
 #
-# Number of ips:          2401
-# Last updated:           2026-12-30 23:24:24
+# Number of ips:          2387
+# Last updated:           2026-12-31 05:37:42
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -114,7 +114,6 @@
 103.130.18.137   # ID  AS63859   PT. Eka Mas Republik
 103.130.18.139   # ID  AS63859   PT. Eka Mas Republik
 103.130.18.14    # ID  AS63859   PT. Eka Mas Republik
-103.130.18.140   # ID  AS63859   PT. Eka Mas Republik
 103.130.18.141   # ID  AS63859   PT. Eka Mas Republik
 103.130.18.142   # ID  AS63859   PT. Eka Mas Republik
 103.130.18.143   # ID  AS63859   PT. Eka Mas Republik
@@ -137,7 +136,6 @@
 103.130.18.167   # ID  AS63859   PT. Eka Mas Republik
 103.130.18.17    # ID  AS63859   PT. Eka Mas Republik
 103.130.18.172   # ID  AS63859   PT. Eka Mas Republik
-103.130.18.177   # ID  AS63859   PT. Eka Mas Republik
 103.130.18.18    # ID  AS63859   PT. Eka Mas Republik
 103.130.18.180   # ID  AS63859   PT. Eka Mas Republik
 103.130.18.181   # ID  AS63859   PT. Eka Mas Republik
@@ -181,7 +179,6 @@
 103.130.18.232   # ID  AS63859   PT. Eka Mas Republik
 103.130.18.234   # ID  AS63859   PT. Eka Mas Republik
 103.130.18.235   # ID  AS63859   PT. Eka Mas Republik
-103.130.18.236   # ID  AS63859   PT. Eka Mas Republik
 103.130.18.237   # ID  AS63859   PT. Eka Mas Republik
 103.130.18.238   # ID  AS63859   PT. Eka Mas Republik
 103.130.18.239   # ID  AS63859   PT. Eka Mas Republik
@@ -273,7 +270,6 @@
 103.135.15.130   # ID  AS138805  Dinas Komunikasi dan Informatika Kota Malang
 103.137.124.97   # ID  AS138832  Dinas Komunikasi dan Informatika Kota Tebing Tinggi
 103.137.65.2     # ID  AS58495   PT Parsaoran Global Datatrans
-103.138.127.4    # ID  AS138851  Pemerintah Kota Payakumbuh
 103.138.40.42    # ID  AS136119  PT Bali Towerindo Sentra, Tbk
 103.138.70.233   # ID  AS138884  PT Centronet Data Indonesia
 103.139.11.188   # ID  AS55699   PT. Cemerlang Multimedia
@@ -298,13 +294,13 @@
 103.145.34.7     # ID  AS139449  PT Lintas Data Multimedia
 103.146.186.38   # ID  AS55664   PT Inovasi Global Mumpuni
 103.146.202.84   # ID  AS136052  PT Cloud Hosting Indonesia
+103.146.38.75    # ID  AS142393  PT Media Solusi Sukses
 103.147.159.196  # ID  AS38513   PT Aplikanusa Lintasarta
 103.147.159.221  # ID  AS38513   PT Aplikanusa Lintasarta
 103.147.159.91   # ID  AS38513   PT Aplikanusa Lintasarta
 103.147.236.186  # ID  AS139971  PT. Medialink Intercontinental
 103.147.8.195    # ID  AS55699   PT. Cemerlang Multimedia
 103.148.131.17   # ID  AS141127  PT Anugerah Cimanuk Raya
-103.148.131.23   # ID  AS141127  PT Anugerah Cimanuk Raya
 103.148.194.111  # ID  AS140003  Rumah Sakit Umum Pusat DR Hasan Sadikin
 103.148.235.102  # ID  AS140006  RSUP DR KARIADI
 103.148.235.249  # ID  AS140006  RSUP DR KARIADI
@@ -346,6 +342,7 @@
 103.152.235.19   # ID  AS56246   PT Sumber Data Indonesia
 103.152.238.43   # ID  AS140448  PT Acces Prima Nusantara
 103.152.242.123  # ID  AS139456  PT DEWAWEB
+103.152.242.196  # ID  AS139456  PT DEWAWEB
 103.153.149.128  # ID  AS64300   PT JARINGANKU SARANA NUSANTARA
 103.153.191.34   # ID  AS140469  PT Wahyu Adidaya Network
 103.153.228.36   # ID  AS23679   PT. Media Antar Nusa
@@ -367,6 +364,7 @@
 103.156.120.47   # ID  AS141088  Politeknik Pelayaran Sumatera Barat
 103.156.164.116  # ID  AS63859   PT. Eka Mas Republik
 103.156.164.19   # ID  AS63859   PT. Eka Mas Republik
+103.156.164.87   # ID  AS63859   PT. Eka Mas Republik
 103.156.17.4     # ID  AS141077  RSTNET
 103.156.71.26    # ID  AS141081  PT Indo Access Semesta
 103.156.75.40    # ID  AS141082  PT Trika Global Media
@@ -376,6 +374,7 @@
 103.157.48.70    # ID  AS63859   PT. Eka Mas Republik
 103.157.64.2     # ID  AS56239   PT Graha Anugrah Sejahtera
 103.158.121.116  # ID  AS141127  PT Anugerah Cimanuk Raya
+103.158.121.118  # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.12   # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.123  # ID  AS141127  PT Anugerah Cimanuk Raya
 103.158.121.133  # ID  AS141127  PT Anugerah Cimanuk Raya
@@ -749,13 +748,11 @@
 103.55.36.199    # ID  AS136052  PT Cloud Hosting Indonesia
 103.55.38.139    # ID  AS136052  PT Cloud Hosting Indonesia
 103.56.207.208   # ID  AS58477   Argon Data Communication
-103.58.161.133   # ID  AS59278   PT Jaringan VNT Indonesia
 103.59.160.116   # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.160.118   # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.160.119   # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.160.124   # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.160.135   # ID  AS150493  PT Gunung Sedayu Sentosa
-103.59.160.144   # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.160.17    # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.160.171   # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.160.18    # ID  AS150493  PT Gunung Sedayu Sentosa
@@ -786,7 +783,6 @@
 103.59.160.94    # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.161.100   # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.161.117   # ID  AS150493  PT Gunung Sedayu Sentosa
-103.59.161.128   # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.161.130   # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.161.132   # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.161.142   # ID  AS150493  PT Gunung Sedayu Sentosa
@@ -817,7 +813,6 @@
 103.59.161.71    # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.161.79    # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.161.94    # ID  AS150493  PT Gunung Sedayu Sentosa
-103.59.94.117    # ID  AS136052  PT Cloud Hosting Indonesia
 103.59.94.199    # ID  AS136052  PT Cloud Hosting Indonesia
 103.59.95.38     # ID  AS136052  PT Cloud Hosting Indonesia
 103.60.180.150   # ID  AS55685   PT Jala Lintas Media
@@ -847,7 +842,6 @@
 103.76.120.114   # ID  AS136052  PT Cloud Hosting Indonesia
 103.76.120.133   # ID  AS136052  PT Cloud Hosting Indonesia
 103.76.120.198   # ID  AS136052  PT Cloud Hosting Indonesia
-103.76.120.90    # ID  AS136052  PT Cloud Hosting Indonesia
 103.76.15.174    # ID  AS131111  PT Mora Telematika Indonesia
 103.76.91.39     # ID  AS150242  PT Kampung Dua Net
 103.76.91.41     # ID  AS150242  PT Kampung Dua Net
@@ -872,12 +866,12 @@
 103.84.142.100   # ID  AS55699   PT. Cemerlang Multimedia
 103.84.142.15    # ID  AS55699   PT. Cemerlang Multimedia
 103.84.194.70    # ID  AS59147   PT. Drupadi Prima
+103.84.230.36    # ID  AS55699   PT. Cemerlang Multimedia
 103.84.230.64    # ID  AS55699   PT. Cemerlang Multimedia
 103.87.148.5     # ID  AS45305   Lintas Data Prima, PT
 103.87.149.65    # ID  AS45305   Lintas Data Prima, PT
 103.87.68.60     # ID  AS150249  PT Atharva Telematika Persada
 103.88.200.138   # ID  AS9341    PT INDONESIA COMNETS PLUS
-103.90.67.254    # ID  AS150265  PT Rajawali Bintang Cemerlang Telkomedia
 103.90.67.3      # ID  AS150265  PT Rajawali Bintang Cemerlang Telkomedia
 103.90.67.84     # ID  AS150265  PT Rajawali Bintang Cemerlang Telkomedia
 103.92.209.3     # ID  AS136110  UNIVERSITAS 17 AGUSTUS 1945 BANYUWANGI
@@ -980,7 +974,6 @@
 114.12.18.217    # ID  -         -
 114.12.19.236    # ID  -         -
 114.12.2.16      # ID  -         -
-114.12.20.206    # ID  -         -
 114.12.21.75     # ID  -         -
 114.12.21.80     # ID  -         -
 114.12.29.90     # ID  -         -
@@ -1030,7 +1023,6 @@
 117.102.109.148  # ID  AS17451   BIZNET NETWORKS
 117.102.121.163  # ID  AS17451   BIZNET NETWORKS
 117.102.87.140   # ID  AS17451   BIZNET NETWORKS
-117.103.169.211  # ID  AS38506   PT Pika Media Komunika
 117.20.56.26     # ID  AS23951   PT JEMBATAN CITRA NUSANTARA
 117.54.12.81     # ID  AS9340    INDO Internet, PT
 117.74.122.13    # ID  AS38515   GRAHAMEDIA INFORMASI, PT.
@@ -1055,7 +1047,6 @@
 118.99.76.179    # ID  AS17451   BIZNET NETWORKS
 118.99.98.150    # ID  AS17451   BIZNET NETWORKS
 118.99.98.245    # ID  AS17451   BIZNET NETWORKS
-118.99.98.47     # ID  AS17451   BIZNET NETWORKS
 119.235.19.66    # ID  AS24532   PT. Inet Global Indo
 119.252.162.202  # ID  AS9341    PT INDONESIA COMNETS PLUS
 119.47.88.254    # ID  AS38527   JAWA POS NATIONAL NETWORK MEDIALINK, PT
@@ -1067,6 +1058,7 @@
 123.176.120.95   # ID  AS38494   PT. Bakrie & Brothers, Tbk
 123.231.151.154  # ID  AS4800    PT Aplikanusa Lintasarta
 123.231.157.242  # ID  AS4800    PT Aplikanusa Lintasarta
+123.231.158.194  # ID  AS4800    PT Aplikanusa Lintasarta
 123.231.165.2    # ID  AS4800    PT Aplikanusa Lintasarta
 123.231.166.202  # ID  AS4800    PT Aplikanusa Lintasarta
 123.231.171.196  # ID  AS4800    PT Aplikanusa Lintasarta
@@ -1109,7 +1101,6 @@
 125.163.179.35   # ID  AS7713    PT Telekomunikasi Indonesia
 125.163.179.67   # ID  AS7713    PT Telekomunikasi Indonesia
 125.163.183.16   # ID  AS7713    PT Telekomunikasi Indonesia
-125.163.210.73   # ID  AS7713    PT Telekomunikasi Indonesia
 125.164.199.79   # ID  AS7713    PT Telekomunikasi Indonesia
 125.164.233.19   # ID  AS7713    PT Telekomunikasi Indonesia
 125.164.39.8     # ID  AS7713    PT Telekomunikasi Indonesia
@@ -1145,7 +1136,6 @@
 140.213.187.75   # ID  AS139994  PT XL Axiata Tbk
 140.213.187.79   # ID  AS139994  PT XL Axiata Tbk
 140.213.190.173  # ID  AS139994  PT XL Axiata Tbk
-140.213.200.4    # ID  AS139994  PT XL Axiata Tbk
 144.79.195.98    # ID  -         -
 144.79.240.81    # ID  AS153577  PT NETWORK SOLUTION PERSADA
 146.196.109.6    # ID  AS139460  PT Maxindo Mitra Solusi
@@ -1160,6 +1150,7 @@
 149.129.236.71   # ID  AS45102   Alibaba (US) Technology Co., Ltd.
 149.129.240.41   # ID  AS45102   Alibaba (US) Technology Co., Ltd.
 149.129.247.90   # ID  AS45102   Alibaba (US) Technology Co., Ltd.
+149.7.63.8       # ID  AS140401  PT Proxi Jaringan Nusantara
 150.107.104.194  # ID  AS142393  PT Media Solusi Sukses
 152.32.153.228   # ID  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 152.32.153.53    # ID  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
@@ -1217,7 +1208,6 @@
 157.66.16.68     # ID  AS136089  PT Mitra Mandiri Network
 157.66.16.74     # ID  AS136089  PT Mitra Mandiri Network
 157.66.16.77     # ID  AS136089  PT Mitra Mandiri Network
-157.66.241.102   # ID  -         -
 157.66.37.24     # ID  AS138804  PT Speed Network Indonesia
 157.66.54.166    # ID  AS141892  CV Andhika Pratama Sanggoro
 157.66.54.188    # ID  AS141892  CV Andhika Pratama Sanggoro
@@ -1380,6 +1370,7 @@
 180.244.4.106    # ID  AS7713    PT Telekomunikasi Indonesia
 180.245.109.117  # ID  AS7713    PT Telekomunikasi Indonesia
 180.245.28.174   # ID  AS7713    PT Telekomunikasi Indonesia
+180.247.105.66   # ID  AS7713    PT Telekomunikasi Indonesia
 180.248.171.214  # ID  AS7713    PT Telekomunikasi Indonesia
 180.249.101.112  # ID  AS7713    PT Telekomunikasi Indonesia
 180.249.152.25   # ID  AS7713    PT Telekomunikasi Indonesia
@@ -1387,7 +1378,6 @@
 180.249.202.42   # ID  AS7713    PT Telekomunikasi Indonesia
 180.249.209.138  # ID  AS7713    PT Telekomunikasi Indonesia
 180.249.216.131  # ID  AS7713    PT Telekomunikasi Indonesia
-180.249.37.145   # ID  AS7713    PT Telekomunikasi Indonesia
 180.250.168.247  # ID  AS7713    PT Telekomunikasi Indonesia
 180.250.187.6    # ID  AS7713    PT Telekomunikasi Indonesia
 180.250.196.141  # ID  AS7713    PT Telekomunikasi Indonesia
@@ -1399,7 +1389,6 @@
 180.251.153.76   # ID  AS7713    PT Telekomunikasi Indonesia
 180.252.12.113   # ID  AS7713    PT Telekomunikasi Indonesia
 180.252.235.152  # ID  AS7713    PT Telekomunikasi Indonesia
-180.252.49.76    # ID  AS7713    PT Telekomunikasi Indonesia
 180.252.61.82    # ID  AS7713    PT Telekomunikasi Indonesia
 180.252.62.210   # ID  AS7713    PT Telekomunikasi Indonesia
 180.252.63.132   # ID  AS7713    PT Telekomunikasi Indonesia
@@ -1426,6 +1415,7 @@
 182.10.168.104   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.105   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.107   # ID  AS23693   PT. Telekomunikasi Selular
+182.10.168.112   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.114   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.118   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.119   # ID  AS23693   PT. Telekomunikasi Selular
@@ -1439,6 +1429,7 @@
 182.10.168.149   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.15    # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.155   # ID  AS23693   PT. Telekomunikasi Selular
+182.10.168.16    # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.164   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.166   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.167   # ID  AS23693   PT. Telekomunikasi Selular
@@ -1448,9 +1439,11 @@
 182.10.168.185   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.187   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.189   # ID  AS23693   PT. Telekomunikasi Selular
+182.10.168.19    # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.197   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.199   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.20    # ID  AS23693   PT. Telekomunikasi Selular
+182.10.168.201   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.202   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.204   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.206   # ID  AS23693   PT. Telekomunikasi Selular
@@ -1461,6 +1454,7 @@
 182.10.168.214   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.219   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.22    # ID  AS23693   PT. Telekomunikasi Selular
+182.10.168.221   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.223   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.226   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.23    # ID  AS23693   PT. Telekomunikasi Selular
@@ -1471,6 +1465,7 @@
 182.10.168.239   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.240   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.242   # ID  AS23693   PT. Telekomunikasi Selular
+182.10.168.248   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.25    # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.250   # ID  AS23693   PT. Telekomunikasi Selular
 182.10.168.254   # ID  AS23693   PT. Telekomunikasi Selular
@@ -1565,6 +1560,7 @@
 182.253.252.112  # ID  AS17451   BIZNET NETWORKS
 182.253.252.82   # ID  AS17451   BIZNET NETWORKS
 182.253.31.67    # ID  AS17451   BIZNET NETWORKS
+182.253.38.73    # ID  AS17451   BIZNET NETWORKS
 182.253.44.40    # ID  AS17451   BIZNET NETWORKS
 182.253.48.141   # ID  AS17451   BIZNET NETWORKS
 182.253.54.128   # ID  AS17451   BIZNET NETWORKS
@@ -1631,6 +1627,7 @@
 182.8.161.28     # ID  AS23693   PT. Telekomunikasi Selular
 182.8.161.29     # ID  AS23693   PT. Telekomunikasi Selular
 182.8.161.32     # ID  AS23693   PT. Telekomunikasi Selular
+182.8.161.35     # ID  AS23693   PT. Telekomunikasi Selular
 182.8.161.39     # ID  AS23693   PT. Telekomunikasi Selular
 182.8.161.4      # ID  AS23693   PT. Telekomunikasi Selular
 182.8.161.41     # ID  AS23693   PT. Telekomunikasi Selular
@@ -1674,7 +1671,6 @@
 182.8.226.179    # ID  AS23693   PT. Telekomunikasi Selular
 182.8.226.205    # ID  AS23693   PT. Telekomunikasi Selular
 182.8.226.250    # ID  AS23693   PT. Telekomunikasi Selular
-182.8.227.165    # ID  AS23693   PT. Telekomunikasi Selular
 182.8.227.79     # ID  AS23693   PT. Telekomunikasi Selular
 182.8.249.120    # ID  AS23693   PT. Telekomunikasi Selular
 182.8.249.169    # ID  AS23693   PT. Telekomunikasi Selular
@@ -1706,6 +1702,7 @@
 202.138.249.26   # ID  AS9657    Melsa-i-net AS
 202.145.0.18     # ID  AS17884   PT. Uninet Media Sakti (ISP)
 202.145.0.61     # ID  AS17884   PT. Uninet Media Sakti (ISP)
+202.146.240.214  # ID  AS9326    PT Centrin Utama
 202.148.15.54    # ID  AS38778   PT. Dutakom Wibawa Putra
 202.150.131.18   # ID  AS23949   PT Comtronics Systems
 202.150.138.153  # ID  AS23949   PT Comtronics Systems
@@ -1720,7 +1717,6 @@
 202.154.191.10   # ID  AS9422    PT SOLNET INDONESIA
 202.155.143.185  # ID  AS151592  PT Awan Data Teknologi
 202.155.143.190  # ID  AS151592  PT Awan Data Teknologi
-202.155.18.150   # ID  -         -
 202.155.18.56    # ID  -         -
 202.155.19.14    # ID  -         -
 202.155.19.203   # ID  -         -
@@ -1777,7 +1773,6 @@
 202.59.205.35    # ID  AS63859   PT. Eka Mas Republik
 202.6.229.22     # ID  AS23756   PADINET - Padi Internet
 202.65.121.211   # ID  AS23951   PT JEMBATAN CITRA NUSANTARA
-202.65.225.113   # ID  AS45700   PT. NAP Info Lintas Nusa
 202.65.225.156   # ID  AS45700   PT. NAP Info Lintas Nusa
 202.65.225.158   # ID  AS45700   PT. NAP Info Lintas Nusa
 202.65.225.21    # ID  AS45700   PT. NAP Info Lintas Nusa
@@ -1793,6 +1788,7 @@
 202.65.239.206   # ID  AS45700   PT. NAP Info Lintas Nusa
 202.65.239.223   # ID  AS45700   PT. NAP Info Lintas Nusa
 202.65.239.29    # ID  AS45700   PT. NAP Info Lintas Nusa
+202.65.239.31    # ID  AS45700   PT. NAP Info Lintas Nusa
 202.65.239.47    # ID  AS45700   PT. NAP Info Lintas Nusa
 202.73.26.31     # ID  AS141892  CV Andhika Pratama Sanggoro
 202.73.27.172    # ID  AS55701   PT. Usaha Adisanggoro
@@ -1821,7 +1817,6 @@
 203.190.116.50   # ID  AS38156   PT. Union Routelink Communication
 203.190.246.209  # ID  AS24211   PT. Detik Ini JUga
 203.190.246.34   # ID  AS24211   PT. Detik Ini JUga
-203.190.246.4    # ID  AS24211   PT. Detik Ini JUga
 203.190.45.24    # ID  AS45317   Jaringan Lintas Utara, PT
 203.29.27.134    # ID  AS135477  PT. Java Digital Nusantara
 203.29.27.216    # ID  AS135477  PT. Java Digital Nusantara
@@ -1866,7 +1861,6 @@
 27.112.70.187    # ID  AS46063   PT.Graha Telekomunikasi Indonesia
 27.112.78.170    # ID  AS136052  PT Cloud Hosting Indonesia
 27.112.78.223    # ID  AS136052  PT Cloud Hosting Indonesia
-27.121.112.140   # ID  AS23679   PT. Media Antar Nusa
 27.121.112.182   # ID  AS23679   PT. Media Antar Nusa
 27.121.80.38     # ID  AS55652   Sumidhaz Permata Bunda, PT
 27.121.84.62     # ID  AS55652   Sumidhaz Permata Bunda, PT
@@ -1918,7 +1912,6 @@
 34.101.242.67    # ID  AS396982  Google LLC
 34.101.245.113   # ID  AS396982  Google LLC
 34.101.251.169   # ID  AS396982  Google LLC
-34.101.251.67    # ID  AS396982  Google LLC
 34.101.252.241   # ID  AS396982  Google LLC
 34.101.252.42    # ID  AS396982  Google LLC
 34.101.254.14    # ID  AS396982  Google LLC
@@ -1969,7 +1962,6 @@
 34.34.223.181    # ID  AS396982  Google LLC
 34.50.100.140    # ID  AS396982  Google LLC
 34.50.100.160    # ID  AS396982  Google LLC
-34.50.102.36     # ID  AS396982  Google LLC
 34.50.106.233    # ID  AS396982  Google LLC
 34.50.107.126    # ID  AS396982  Google LLC
 34.50.107.202    # ID  AS396982  Google LLC
@@ -1978,7 +1970,6 @@
 34.50.118.159    # ID  AS396982  Google LLC
 34.50.118.60     # ID  AS396982  Google LLC
 34.50.120.105    # ID  AS396982  Google LLC
-34.50.120.204    # ID  AS396982  Google LLC
 34.50.122.234    # ID  AS396982  Google LLC
 34.50.124.216    # ID  AS396982  Google LLC
 34.50.125.221    # ID  AS396982  Google LLC
@@ -1986,10 +1977,8 @@
 34.50.64.172     # ID  AS396982  Google LLC
 34.50.67.132     # ID  AS396982  Google LLC
 34.50.68.73      # ID  AS396982  Google LLC
-34.50.69.49      # ID  AS396982  Google LLC
 34.50.70.174     # ID  AS396982  Google LLC
 34.50.70.254     # ID  AS396982  Google LLC
-34.50.75.172     # ID  AS396982  Google LLC
 34.50.77.153     # ID  AS396982  Google LLC
 34.50.78.119     # ID  AS396982  Google LLC
 34.50.81.93      # ID  AS396982  Google LLC
@@ -1999,10 +1988,8 @@
 34.50.85.27      # ID  AS396982  Google LLC
 34.50.87.78      # ID  AS396982  Google LLC
 34.50.88.150     # ID  AS396982  Google LLC
-34.50.90.82      # ID  AS396982  Google LLC
 34.50.91.223     # ID  AS396982  Google LLC
 34.50.91.252     # ID  AS396982  Google LLC
-34.50.94.86      # ID  AS396982  Google LLC
 35.219.1.193     # ID  AS15169   Google LLC
 35.219.1.6       # ID  AS15169   Google LLC
 35.219.10.204    # ID  AS15169   Google LLC
@@ -2210,7 +2197,6 @@
 36.93.76.226     # ID  AS7713    PT Telekomunikasi Indonesia
 36.93.95.42      # ID  AS7713    PT Telekomunikasi Indonesia
 36.94.105.45     # ID  AS7713    PT Telekomunikasi Indonesia
-36.94.105.46     # ID  AS7713    PT Telekomunikasi Indonesia
 36.94.214.2      # ID  AS7713    PT Telekomunikasi Indonesia
 36.94.228.17     # ID  AS7713    PT Telekomunikasi Indonesia
 36.94.238.210    # ID  AS7713    PT Telekomunikasi Indonesia
@@ -2230,7 +2216,6 @@
 38.147.122.210   # ID  AS55688   PT. Beon Intermedia
 38.172.143.97    # ID  AS140026  PT. KUPANG INTERMEDIA
 38.183.145.98    # ID  AS140457  PT Ikhlas Cipta Teknologi
-38.183.146.7     # ID  AS140457  PT Ikhlas Cipta Teknologi
 38.248.19.246    # ID  AS141983  PT Rajeg Media Telekomunikasi
 38.253.224.109   # ID  AS174     Cogent Communications, LLC
 38.253.224.13    # ID  AS174     Cogent Communications, LLC
@@ -2248,7 +2233,6 @@
 43.129.54.140    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.129.56.112    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.129.56.70     # ID  AS132203  Tencent Building, Kejizhongyi Avenue
-43.133.128.210   # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.133.128.219   # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.133.131.38    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.133.134.10    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
@@ -2261,6 +2245,7 @@
 43.133.147.141   # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.133.147.55    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.133.149.94    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
+43.133.155.51    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.133.155.59    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.157.198.24    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.157.200.201   # ID  AS132203  Tencent Building, Kejizhongyi Avenue
@@ -2329,8 +2314,9 @@
 45.126.43.245    # ID  AS151592  PT Awan Data Teknologi
 45.126.43.38     # ID  AS151592  PT Awan Data Teknologi
 45.158.126.68    # ID  AS141968  PT Industri Kreatif Digital
-45.198.12.52     # ID  AS149940  PT Mulia Batam Net
 45.198.148.2     # ID  AS63859   PT. Eka Mas Republik
+45.198.148.6     # ID  AS63859   PT. Eka Mas Republik
+45.198.20.243    # ID  AS140457  PT Ikhlas Cipta Teknologi
 45.198.32.107    # ID  AS138089  PT.Global Media Data Prima
 45.198.32.221    # ID  AS138089  PT.Global Media Data Prima
 45.198.33.21     # ID  AS138089  PT.Global Media Data Prima
