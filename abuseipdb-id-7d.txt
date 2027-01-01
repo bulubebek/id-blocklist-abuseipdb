@@ -1,8 +1,8 @@
 #
 # Aggregated Blocklist for AbuseIPDB: Indonesia most reported IP addresses.
 #
-# Number of ips:          1374
-# Last updated:           2027-01-01 05:56:42
+# Number of ips:          1399
+# Last updated:           2027-01-01 14:48:53
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -12,6 +12,7 @@
 101.255.138.156  # ID  AS38511   PT Remala Abadi
 101.50.2.190     # ID  AS55688   PT. Beon Intermedia
 102.129.210.166  # ID  AS200017  Elisteka UAB
+103.1.50.81      # ID  AS142352  PT. PRATAMA HASTA UTAMA SOLUSINDO
 103.10.171.163   # ID  AS56255   PT Transtech Communication Media
 103.100.174.222  # ID  AS136841  PT MITRA TELEMEDIA MANUNGGAL
 103.100.84.79    # ID  AS136834  POLITANI Pangkep
@@ -309,6 +310,7 @@
 103.168.136.2    # ID  AS4800    PT Aplikanusa Lintasarta
 103.168.137.7    # ID  AS4800    PT Aplikanusa Lintasarta
 103.168.147.201  # ID  AS140443  PT Herza Digital Indonesia
+103.168.147.235  # ID  AS140443  PT Herza Digital Indonesia
 103.168.159.158  # ID  AS142317  PT Cover Network Indonesia
 103.168.190.114  # ID  AS142319  PT Telemedia Komunikasi Pratama
 103.169.0.119    # ID  -         -
@@ -462,6 +464,7 @@
 103.247.14.119   # ID  AS131706  PT SELARAS CITRA TERABIT
 103.247.15.169   # ID  AS131706  PT SELARAS CITRA TERABIT
 103.247.21.250   # ID  AS58485   WIFIAN ID
+103.247.21.251   # ID  AS58485   WIFIAN ID
 103.247.226.209  # ID  AS38750   Telemedia Dinamika Sarana, PT
 103.247.23.133   # ID  AS58485   WIFIAN ID
 103.248.25.4     # ID  AS132658  Dinas Komunikasi dan Informatika Provinsi Sumatera Utara
@@ -480,6 +483,7 @@
 103.31.249.57    # ID  AS139427  PT Lintas Persada Optika
 103.31.38.83     # ID  AS136052  PT Cloud Hosting Indonesia
 103.31.39.72     # ID  AS136052  PT Cloud Hosting Indonesia
+103.36.10.165    # ID  AS133360  PT Awinet Global Mandiri
 103.36.32.186    # ID  AS131111  PT Mora Telematika Indonesia
 103.38.104.202   # ID  AS151567  PT Tunas Media Data
 103.38.106.59    # ID  AS152009  PT Global Koneksi Investama
@@ -495,6 +499,7 @@
 103.49.239.65    # ID  AS136052  PT Cloud Hosting Indonesia
 103.52.115.189   # ID  AS136052  PT Cloud Hosting Indonesia
 103.52.16.98     # ID  AS133811  PT Inti Bangun Sejahtera, tbk
+103.52.212.216   # ID  AS151592  PT Awan Data Teknologi
 103.54.1.2       # ID  AS140411  UNIVERSITAS PARAMADINA
 103.55.38.139    # ID  AS136052  PT Cloud Hosting Indonesia
 103.59.160.119   # ID  AS150493  PT Gunung Sedayu Sentosa
@@ -530,6 +535,7 @@
 103.59.161.154   # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.161.159   # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.161.168   # ID  AS150493  PT Gunung Sedayu Sentosa
+103.59.161.175   # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.161.178   # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.161.194   # ID  AS150493  PT Gunung Sedayu Sentosa
 103.59.161.203   # ID  AS150493  PT Gunung Sedayu Sentosa
@@ -667,6 +673,7 @@
 118.97.34.172    # ID  AS7713    PT Telekomunikasi Indonesia
 118.97.45.233    # ID  AS7713    PT Telekomunikasi Indonesia
 118.97.46.244    # ID  AS7713    PT Telekomunikasi Indonesia
+118.99.103.130   # ID  AS17451   BIZNET NETWORKS
 118.99.106.117   # ID  AS17451   BIZNET NETWORKS
 118.99.106.236   # ID  AS17451   BIZNET NETWORKS
 118.99.124.243   # ID  AS17451   BIZNET NETWORKS
@@ -678,6 +685,7 @@
 121.101.129.153  # ID  AS131706  PT SELARAS CITRA TERABIT
 123.231.151.154  # ID  AS4800    PT Aplikanusa Lintasarta
 123.231.157.178  # ID  AS4800    PT Aplikanusa Lintasarta
+123.231.157.242  # ID  AS4800    PT Aplikanusa Lintasarta
 123.231.158.194  # ID  AS4800    PT Aplikanusa Lintasarta
 123.231.166.202  # ID  AS4800    PT Aplikanusa Lintasarta
 123.231.171.196  # ID  AS4800    PT Aplikanusa Lintasarta
@@ -704,6 +712,7 @@
 125.161.90.171   # ID  AS7713    PT Telekomunikasi Indonesia
 125.162.165.165  # ID  AS7713    PT Telekomunikasi Indonesia
 125.162.167.112  # ID  AS7713    PT Telekomunikasi Indonesia
+125.162.218.12   # ID  AS7713    PT Telekomunikasi Indonesia
 125.162.83.218   # ID  AS7713    PT Telekomunikasi Indonesia
 125.163.179.67   # ID  AS7713    PT Telekomunikasi Indonesia
 125.163.183.16   # ID  AS7713    PT Telekomunikasi Indonesia
@@ -1091,6 +1100,7 @@
 202.52.140.18    # ID  AS46061   PT. Adi Inti Mandiri
 202.59.205.12    # ID  AS63859   PT. Eka Mas Republik
 202.59.205.29    # ID  AS63859   PT. Eka Mas Republik
+202.59.205.33    # ID  AS63859   PT. Eka Mas Republik
 202.59.205.81    # ID  AS63859   PT. Eka Mas Republik
 202.6.229.22     # ID  AS23756   PADINET - Padi Internet
 202.65.121.211   # ID  AS23951   PT JEMBATAN CITRA NUSANTARA
@@ -1111,6 +1121,7 @@
 203.128.83.106   # ID  AS18103   Neuviz Net
 203.142.77.154   # ID  AS17451   BIZNET NETWORKS
 203.142.83.202   # ID  AS38482   Biznet ISP
+203.142.86.164   # ID  AS38482   Biznet ISP
 203.145.35.250   # ID  AS136052  PT Cloud Hosting Indonesia
 203.145.63.139   # ID  AS46023   PT Quantum Tera Network
 203.160.61.18    # ID  AS24527   PT Hanastar dakara
@@ -1135,6 +1146,7 @@
 210.79.191.205   # ID  AS136052  PT Cloud Hosting Indonesia
 210.79.191.76    # ID  AS136052  PT Cloud Hosting Indonesia
 210.87.124.165   # ID  AS152059  CV Brawijaya Giga Network
+210.87.124.26    # ID  AS152059  CV Brawijaya Giga Network
 210.87.125.27    # ID  AS152059  CV Brawijaya Giga Network
 210.87.84.35     # ID  AS58495   PT Parsaoran Global Datatrans
 210.87.93.99     # ID  AS149360  PT Indo Telemedia Solusi
@@ -1154,6 +1166,7 @@
 34.101.106.184   # ID  AS396982  Google LLC
 34.101.106.233   # ID  AS396982  Google LLC
 34.101.113.217   # ID  AS396982  Google LLC
+34.101.113.25    # ID  AS396982  Google LLC
 34.101.116.77    # ID  AS396982  Google LLC
 34.101.119.158   # ID  AS396982  Google LLC
 34.101.123.201   # ID  AS396982  Google LLC
@@ -1180,6 +1193,7 @@
 34.101.217.156   # ID  AS396982  Google LLC
 34.101.217.45    # ID  AS396982  Google LLC
 34.101.230.214   # ID  AS396982  Google LLC
+34.101.242.118   # ID  AS396982  Google LLC
 34.101.242.67    # ID  AS396982  Google LLC
 34.101.245.113   # ID  AS396982  Google LLC
 34.101.252.42    # ID  AS396982  Google LLC
@@ -1190,14 +1204,19 @@
 34.101.38.236    # ID  AS396982  Google LLC
 34.101.38.76     # ID  AS396982  Google LLC
 34.101.39.139    # ID  AS396982  Google LLC
+34.101.52.96     # ID  AS396982  Google LLC
+34.101.53.53     # ID  AS396982  Google LLC
 34.101.53.95     # ID  AS396982  Google LLC
 34.101.54.98     # ID  AS396982  Google LLC
+34.101.59.204    # ID  AS396982  Google LLC
 34.101.65.221    # ID  AS396982  Google LLC
 34.101.67.84     # ID  AS396982  Google LLC
+34.101.69.107    # ID  AS396982  Google LLC
 34.101.71.212    # ID  AS396982  Google LLC
 34.101.88.153    # ID  AS396982  Google LLC
 34.101.99.26     # ID  AS396982  Google LLC
 34.128.101.193   # ID  AS396982  Google LLC
+34.128.111.69    # ID  AS396982  Google LLC
 34.128.67.170    # ID  AS396982  Google LLC
 34.128.69.172    # ID  AS396982  Google LLC
 34.128.70.11     # ID  AS396982  Google LLC
@@ -1210,15 +1229,19 @@
 34.34.216.153    # ID  AS396982  Google LLC
 34.34.217.85     # ID  AS396982  Google LLC
 34.34.219.26     # ID  AS396982  Google LLC
+34.34.221.131    # ID  AS396982  Google LLC
 34.34.221.6      # ID  AS396982  Google LLC
 34.34.221.99     # ID  AS396982  Google LLC
 34.34.223.171    # ID  AS396982  Google LLC
 34.50.100.140    # ID  AS396982  Google LLC
 34.50.100.160    # ID  AS396982  Google LLC
+34.50.101.161    # ID  AS396982  Google LLC
 34.50.103.8      # ID  AS396982  Google LLC
 34.50.106.233    # ID  AS396982  Google LLC
+34.50.107.102    # ID  AS396982  Google LLC
 34.50.107.126    # ID  AS396982  Google LLC
 34.50.111.84     # ID  AS396982  Google LLC
+34.50.112.155    # ID  AS396982  Google LLC
 34.50.118.159    # ID  AS396982  Google LLC
 34.50.118.60     # ID  AS396982  Google LLC
 34.50.122.234    # ID  AS396982  Google LLC
@@ -1227,6 +1250,7 @@
 34.50.70.174     # ID  AS396982  Google LLC
 34.50.77.153     # ID  AS396982  Google LLC
 34.50.78.119     # ID  AS396982  Google LLC
+34.50.81.74      # ID  AS396982  Google LLC
 34.50.81.93      # ID  AS396982  Google LLC
 34.50.82.164     # ID  AS396982  Google LLC
 34.50.85.27      # ID  AS396982  Google LLC
@@ -1340,6 +1364,7 @@
 43.173.1.69      # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.173.11.89     # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.173.30.248    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
+43.173.35.181    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.173.37.251    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.173.52.166    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
 43.173.53.213    # ID  AS132203  Tencent Building, Kejizhongyi Avenue
